@@ -1,0 +1,14 @@
+name: websocket-node
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ../../:/workspace:cached
+      - webSocket_node_node_modules_front:/workspace/front/node_modules
+      - webSocket_node_node_modules_back:/workspace/back/node_modules
+    tty: true
+volumes:
+  webSocket_node_node_modules_front:
+  webSocket_node_node_modules_back:
